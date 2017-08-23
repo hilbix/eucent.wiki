@@ -6,4 +6,4 @@
 
 Und hier die WTF-Fraktion.
 
-- https://www.coindash.io/ Der Derivatehandel brachte uns den Bankencrash.  Man muss ein Schneeballsystem halt nur hübsch verpacken.
+- https://www.coindash.io/ Der Derivatehandel brachte uns den Bankencrash.  Man muss ein Schneeballsystem halt nur hübsch genug verpacken, dann sieht man es nimmer.  Aber das war nur der Anfang, jetzt entstehen schon die ersten Metas!
