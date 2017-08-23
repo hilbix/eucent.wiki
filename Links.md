@@ -6,4 +6,4 @@
 
 Und hier die WTF-Fraktion.
 
-- https://www.coindash.io/ Der Derivatehandel brachte uns den Bankencrash.  Man muss ein Schneeballsystem halt nur hübsch genug verpacken, dann sieht man es nimmer.  Aber das war nur der Anfang, jetzt entstehen schon die ersten Metas!  Wer gewinnt beim Gold-Rush bekanntlich am Meisten?  Die Ausrüster!
+- https://www.coindash.io/ Der Derivatehandel brachte uns den Bankencrash.  Man muss ein Schneeballsystem halt nur hübsch genug verpacken, dann sieht man es nimmer.  Aber das war nur der Anfang, jetzt entstehen schon die ersten Metas!  Vollkommen logisch, denn wer gewinnt beim Gold-Rush bekanntlich am Meisten?  Die Ausrüster!
